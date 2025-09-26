@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eassey travel </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <style>
+        body{
+            margin: 0px;
+            padding: opx;
+            background-color:white;
+        }
+        .header{
+            background-color:skyblue;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+        }
+        header,i{
+            padding: 20px;
+        }
+        h1{
+            padding-right: 400px;
+        }
+        .fa-bus{
+            font-size: 40px;
+        }
+        .header ul{
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            padding: 20px;
+        }
+        .header ul li{
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+          li:hover{
+            color: blue;
+            font-weight: bold;
+            padding: 10px;
+        }
+        .content{
+            background-image: url("https://res.cloudinary.com/dda6pnqwd/image/upload/v1756279323/travel_1_qvfxh5.jpg");
+            height: 500px;
+            background-image: no-repeat;
+            background-size: cover;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            flex-wrap: wrap;
+        }
+        .services{
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            margin-top: 20px;
+            justify-content: space-evenly;
+        }
+        .servicesheading{
+            text-align: center;
+
+        }
+        .card1,.card2,.card3,.cardimg1,.cardimg2,.cardimg3{
+            max-width: 400px;
+            border: 1px solid black;
+            text-align: center;
+            background: 10px;
+
+        }
+        .aboutus{
+            padding-top:50px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            background-color: aliceblue;
+            justify-content: space-evenly;
+            margin-top: 20px;
+
+        }
+        .sideimg{
+            max-width: 400px;
+        }
+        .text{
+            max-width: 500px;
+            text-align: justify;
+
+        }
+        .g1.g2.g3.g4.g5{
+            max-width: 400px;
+            cursor: pointer;
+            transition: transform 1s;
+        }
+        .g1:hover,.g2:hover,.g3:hover,.g4:hover,.g5:hover{
+            transform: scale(1.1);
+        }
+        .gallerytext{
+            position: absolute;
+            width: 100%;
+            font-size: 2rem;
+            text-align: center;
+            margin-top: 80px;
+        }
+        .footer{
+            text-align: center;
+            background-color: aqua;
+            padding: 10px;
+            margin-top: 20px;
+        }
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+    
+          
+        <i class="fa-solid fa-bus"></i>
+            <h1>Eassey Travel</h1>
+            <ul>
+                <li>home</li>
+                <li>about</li>
+                <li>services</li>
+                <li>contact</li>
+            </ul>
+    </div>
+
+    <div class="content">
+         <h2>Welcome to eassey travel</h2>
+        <p>Your one-stop solution for all your travel needs.</p>
+    </div>
+    <div class="main-content">
+        
+    </div>
+    <div class="services">
+        <h2 class="services heading">Explore Our Services</h2>
+       <div class="card1"><img src="https://res.cloudinary.com/dda6pnqwd/image/upload/v1756279323/travel_3_wre1rv.jpg" class="card img1">
+       <p>travel with all the freeness</p></div>
+       <div class="card2"><img src="https://res.cloudinary.com/dda6pnqwd/image/upload/v1756279322/travel_4_phxbxi.jpg" class="card img2">
+       <p> travel is an joing is very happy</p></div>
+       <div class="card3"><img src="https://res.cloudinary.com/dda6pnqwd/image/upload/v1756279322/travel_2_cwwf8t.jpg" class="card img3">
+       <p>travel with affordble prices budgent friendly</p></div>
+
+    </div>
+    <div class="aboutus">
+        <h2 class="about heading">About Us</h2>
+        <img src="https://res.cloudinary.com/dda6pnqwd/image/upload/v1756279322/plain_travel_1_y9xoys.jpg" class="sideimage">
+        <p class="text">At eassey travel, we are committed to providing you with the best travel experience possible. Our team of experts is here to assist you every step of the way.</p>
+    </div>
+    <div class="gallery">
+        <h2 class="gallery heading">Travel Gallery</h2>
+        <div class="images">
+            <img src="https://res.cloudinary.com/dda6pnqwd/image/upload/v1756279322/plain_travel_2_hwd71z.jpg" alt="img" class="g1">
+            <img src="https://res.cloudinary.com/dda6pnqwd/image/upload/v1756279322/travel_5_edrlme.jpg" alt="img" class="g2">
+            <img src="https://res.cloudinary.com/dda6pnqwd/image/upload/v1756279322/travel_2_cwwf8t.jpg" alt="img"class="g3">
+            <img src="https://res.cloudinary.com/dda6pnqwd/image/upload/v1753113492/cld-sample-2.jpg" alt="img" width="200px" height="200px"  class="g4">
+            <img src="https://res.cloudinary.com/dda6pnqwd/image/upload/v1753113489/samples/balloons.jpg" alt="img" width="200px" height="200px" class="g5">
+        </div>
+
+    </div>
+    <div class="footer">
+       
+        <p>&copy; 2023 eassey travel. All rights reserved.</p>
+    </div>
+
+</div>
+    
+</body>
+</html>
